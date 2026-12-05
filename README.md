@@ -4,6 +4,12 @@
 
 [Web server](https://compbiozhanglab.com/kinarank/) · [Online tutorial](https://compbiozhanglab.com/kinarank/tutorial) · [Data sources](DATA_SOURCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
+## Availability
+
+KinaRank is freely accessible without registration through the [web server](https://compbiozhanglab.com/kinarank/), where users can run both analysis modes, explore example results, and consult the [online tutorial](https://compbiozhanglab.com/kinarank/tutorial).
+
+This repository provides the source code for the command-line implementation of the scientific workflow. Third-party reference datasets are not bundled, and a complete public acquisition route for the frozen reference snapshot is not yet available. Local execution requires the appropriate reference files obtained under their applicable terms. Users without these files can use the hosted web server. See [Data sources](DATA_SOURCES.md) and [Third-party notices](THIRD_PARTY_NOTICES.md).
+
 ## Overview
 
 KinaRank prioritizes candidate kinases for individual samples by integrating kinase activity with directional signaling influence and network non-bypassability. It is designed to complement, rather than replace, kinase activity inference. Candidate rankings and drug–target annotations support hypothesis generation and experimental follow-up; they do not establish causal dependency, treatment efficacy or clinical recommendations.
@@ -41,7 +47,7 @@ The activity example uses the original published scores for a subset of kinases,
 
 The examples below assume you have obtained the source repository and are running commands from its root directory, using Bash on Linux. Run local installations as an ordinary user, not as root.
 
-### Reference data availability — release candidate
+### Reference data availability
 
 **Reference files are not bundled in this repository.** Redistribution permissions and a public acquisition route for the exact integrated snapshots are not yet fully established. A complete local installation requires independently obtaining the corresponding licensed reference files with the relative paths and SHA-256 hashes in `environment/reference-data-release-manifest.json`. The local reference installer does not fetch restricted databases. As a verified exception, the separate OmniPath acquisition script below can reconstruct the exact canonical network content from the academic API, provided the upstream content has not changed. The four KLAIC references have a verified pinned upstream Git commit; see Option B for conditional acquisition after confirming applicable data permissions. Other reference files still require the authorized frozen snapshot. The CLI human kinome workbook retains only the original 528 ordered UniProt accessions and Gene Names; the web server retains its full annotation table. The CLI installer requires the exact validated two-column workbook, not a regenerated XLSX or the original full workbook.
 
@@ -173,16 +179,17 @@ Phosphorylation mode additionally exports `kinase_activity.csv`, `kinase_activit
 - `r-package-versions.tsv`, `r-install-order.tsv`, `r-source-release-manifest.tsv` and `dreamai-source-manifest.json` under `environment/` record the validated R environment and sources.
 - `environment/reference-data-release-manifest.json` records the exact reference files used by the CLI release candidate. `environment/reference-data-manifest.json` records the audited original web-server snapshot; it is not the CLI installation manifest.
 - `scripts/check_install.py` checks the requested environment and reference data before scientific analysis. A successful check is not a validation of every possible input.
-- `scripts/compare_cli_results.py` supports maintainer comparisons against known reference results. The earlier independent example runs reproduced the web-server scientific outputs. The final trimmed/canonical reference snapshot has passed installation checks; full end-to-end comparison using that snapshot is a separate release gate.
+- `scripts/compare_cli_results.py` supports maintainer comparisons against known reference results. The final CLI snapshot was evaluated on Ubuntu 24.04 using Python 3.12.3, R 4.5.3 and the validated reference files. All 20 reference and example files passed integrity checks. Both example workflows completed successfully (17 activity-input samples and 105 phosphorylation-input samples). All 20 scientific-output comparison checks (9 for activity mode and 11 for phosphorylation mode) passed against previously validated CLI outputs, including rankings, network metrics, regulatory paths, pairwise influence, and inferred kinase activities and source annotations where applicable.
+- The R dependency installer was tested using an empty library and a verified offline source cache: all 76 archives and the reconstructed DreamAI source passed integrity checks; all 77 R packages passed version and library-path checks, and the DreamAI KNN and ComBat functional tests passed. This does not establish a complete public online installation route or validation on other platforms.
 - Fixed versions and checksums improve reproducibility but do not guarantee bitwise identity across operating systems or numerical libraries. Candidate prioritization depends on the input activity, available evidence and network coverage.
 
 Run `python kinarank.py --help` for command-line options. See the [data source documentation](DATA_SOURCES.md) for the frozen resource provenance and transformation details.
 
 ## 6. License and citation
 
-The proposed MIT license applies only to original KinaRank software for which the project has licensing authority. Third-party software, including KLAIC and DreamAI patches, retains its own terms and attribution. Reference and example data are excluded from the MIT grant. See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [patches/README.md](patches/README.md).
+The MIT license in this repository applies to original KinaRank software for which the copyright holders have licensing authority. Third-party software, including KLAIC and DreamAI patches, retains its own terms and attribution. Reference and example data are excluded from the MIT grant. See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [patches/README.md](patches/README.md).
 
-A software citation record is provided in [CITATION.cff](CITATION.cff). Author order, version and publication details are subject to final maintainer approval; no manuscript DOI is asserted here. Cite the applicable upstream methods and databases as well.
+A software citation record is provided in [CITATION.cff](CITATION.cff). The listed software authors are Menghuan Zhang, Yizhi Zhang and Yong Zhang. A formal software release version and manuscript DOI are not yet specified. Cite the applicable upstream methods and databases as well.
 
 ## 7. Contact
 
