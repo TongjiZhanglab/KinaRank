@@ -66,3 +66,11 @@ Before publication:
 - Validate the final packaged installation after the acquisition route and release manifest are established.
 
 A public code-only release may be possible before all data permissions are resolved, but it should accurately state the reference-data prerequisites and any resulting limits on end-to-end reproducibility. The complete public-data release is not yet cleared.
+
+## DreamAI original license documents
+
+The original DreamAI license documents and package
+metadata are preserved in [patches/licenses/](patches/licenses/).
+
+See [patches/README.md](patches/README.md) for the
+upstream version, modified files and license boundaries.
