@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use KinaRank in your research, please cite this software."
+title: "KinaRank: Beyond Kinase Activity"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Menghuan
+  - family-names: Zhang
+    given-names: Yizhi
+  - family-names: Zhang
+    given-names: Yong
+license: MIT
+url: "https://compbiozhanglab.com/kinarank/"
+abstract: "KinaRank is a network-informed kinase target prioritization tool that integrates kinase activity, directional influence, and non-bypassability."

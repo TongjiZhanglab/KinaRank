@@ -1,0 +1,12 @@
+# KinaRank: Full analysis mode
+# Includes Activity and Phosphorylation modes
+-r requirements-activity.txt
+
+kinase-library==1.8.0
+gseapy==1.1.8
+scikit-learn==1.6.1
+matplotlib==3.8.4
+seaborn==0.13.2
+threadpoolctl==3.8.0
+tqdm==4.66.6
+joblib==1.6.0

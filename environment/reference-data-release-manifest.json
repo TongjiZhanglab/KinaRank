@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "snapshot_audit_date": "2026-12-05",
+  "production_manifest_sha256": "7dae489ef84ae53d17699385c5c5f6fd2a5a365fe355df3ca1276dff0faf494b",
+  "files": [
+    {
+      "path": "1.data/OmniPath/omnipath_interactions.parquet",
+      "resource": "OmniPath",
+      "bytes": 2947944,
+      "sha256": "60d8305b8e8c206b6f4833910ca6d82e26b7bef3936d0c3c4c82d8630510d571"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/BRCA/BRCA.csv",
+      "resource": "LinkedOmicsKB BRCA reference cohort",
+      "bytes": 38928709,
+      "sha256": "93877e1ae42a6bddf33772c541cbb251c2f1df8ae36488d7bbcc5656bd0e0c91"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/CCRCC/CCRCC.csv",
+      "resource": "LinkedOmicsKB CCRCC reference cohort",
+      "bytes": 34453003,
+      "sha256": "38c1881b443df72d515ac932a2383e15e196aa0a408b23cc5bf3eb63d709f0d1"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/COAD/COAD.csv",
+      "resource": "LinkedOmicsKB COAD reference cohort",
+      "bytes": 23757618,
+      "sha256": "b78d5451ae3f3ee2dc460535f0c30851a180ea0dd33f2a41587c95b1db291b2b"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/GBM/GBM.csv",
+      "resource": "LinkedOmicsKB GBM reference cohort",
+      "bytes": 53280928,
+      "sha256": "72a8bd6cb35f325092dc712e6b9127671d258cbce1da16669669653dd908b404"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/HNSCC/HNSCC.csv",
+      "resource": "LinkedOmicsKB HNSCC reference cohort",
+      "bytes": 43022608,
+      "sha256": "9873fd49df708d144813091f110da4bdad0d8f5e575a66f41b279d9f8df3a399"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/LSCC/LSCC.csv",
+      "resource": "LinkedOmicsKB LSCC reference cohort",
+      "bytes": 47963448,
+      "sha256": "7c12fa20244cc7767af0933ce360fdcc5c330a17f8edf744d4d9830af6f57332"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/LUAD/LUAD.csv",
+      "resource": "LinkedOmicsKB LUAD reference cohort",
+      "bytes": 44293760,
+      "sha256": "b173973cd48c68dcefadf3ed624eebf454021fb0d7e6692b1ee1c7bcf82d6e40"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/OV/OV.csv",
+      "resource": "LinkedOmicsKB OV reference cohort",
+      "bytes": 22897109,
+      "sha256": "1bcdbf1f33efcfce4b463bde88a197932e44a3e8ac9ebd3d66ddcdbb2a3d2d38"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/PDAC/PDAC.csv",
+      "resource": "LinkedOmicsKB PDAC reference cohort",
+      "bytes": 38360019,
+      "sha256": "ef6a84870f180df77248046f4e211e5ea20e309a5c4bb63d97448d39d09fe772"
+    },
+    {
+      "path": "1.data/bg_cohort_phos_linkedomicskb/UCEC/UCEC.csv",
+      "resource": "LinkedOmicsKB UCEC reference cohort",
+      "bytes": 44826057,
+      "sha256": "d88c461267b0576fcc4ab6faf6b6ccb3d2759590b390b5dc7dd1615634b73395"
+    },
+    {
+      "path": "1.data/drug_targets/fda_pki_kinase_target_merged.csv",
+      "resource": "Drug-kinase evidence",
+      "bytes": 44908,
+      "sha256": "68f9978e82d2fe9ba0dbc99c495cc3c72845a47cf2abd0fe4eba811c02d630a9",
+      "production_sha256": "9237e6ad81f6e041579789a7da43c86df104b1bb26a8d5edaa13e61a3854ff5a",
+      "transformation": "Remove KiRHub rows; validated 937-record CSV"
+    },
+    {
+      "path": "1.data/examples/example_activity_df.csv",
+      "resource": "Activity example",
+      "bytes": 44365,
+      "sha256": "8ceed4b3534c9d4b823522d42d841e2ae294433856f6af2fcd91c257cc6410fd"
+    },
+    {
+      "path": "1.data/examples/example_phos_df.csv",
+      "resource": "Phosphorylation example",
+      "bytes": 45145338,
+      "sha256": "2e5286b0a4870afed0bb89433a51fb1547d26c5cac283bd7166f390900346d1a"
+    },
+    {
+      "path": "1.data/human_kinome/activity_indicating_sites.csv",
+      "resource": "Activity-indicating sites",
+      "bytes": 89448,
+      "sha256": "0efb351ff4c183206e6cbc07972d40610a485e20caff79c8b76b09b5867b61fc"
+    },
+    {
+      "path": "1.data/human_kinome/final_human_protein_kinase_with_anno.xlsx",
+      "resource": "Human kinome",
+      "bytes": 17102,
+      "sha256": "2fcd3ce844b5e18efb2f2a92ec6802f1f7f4a5040a509cf57ead77b0165288d1",
+      "production_sha256": "537536c5c712fe80956f119855cd4e0346bcc56ea080e4531afbc0ecf4b12413",
+      "transformation": "Retain only UniprotID and Gene Names in original order; both CLI loaders validated"
+    },
+    {
+      "path": "engine/klaic/data/curated_lib.csv",
+      "resource": "Curated kinase-substrate relationships",
+      "bytes": 600365,
+      "sha256": "153d15ff6e9eb506cde50b3034b3909ee4cd01746bc4b246dbaa8ca5113cccb7",
+      "production_sha256": "ed458eda9d1d855b673203005d784230cff537f8cf83f58d3b26abf6e50f66d2",
+      "transformation": "Normalize terminal LF to a single newline"
+    },
+    {
+      "path": "engine/klaic/data/kl_kinase_gname2uid.pkl",
+      "resource": "Kinase identifier mapping",
+      "bytes": 6389,
+      "sha256": "6f8a90e7bd0434e76a05e91d0d5b08f08151fd7e2ad5f55500657c9aa62ef7a0"
+    },
+    {
+      "path": "engine/klaic/data/string700.pkl",
+      "resource": "STRING700",
+      "bytes": 332762,
+      "sha256": "c7b1cbf0817482e5232eac50387768e4859c633866cf1b440f9b7347a248383b"
+    },
+    {
+      "path": "engine/klaic/data/uniprot_human_protein_fasta.pkl",
+      "resource": "UniProt human protein sequences",
+      "bytes": 25172636,
+      "sha256": "8d3f0027e9808820c93462290d65f353d7d2a9188678b5ab8f2a2162f860de7c"
+    }
+  ]
+}

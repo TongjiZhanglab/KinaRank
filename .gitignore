@@ -1,0 +1,45 @@
+# Reference files and examples are separately licensed; never commit by default.
+/1.data/
+/engine/klaic/data/
+/vendor/
+# Private build and audit records containing internal paths.
+/environment/r-source-manifest.tsv
+# Local environments, compiled files, caches.
+/.venv*/
+/.r-env/
+/.r-library/
+/.r-cache/
+/.runtime/
+/runtime/
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.dll
+*.dylib
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.Rprofile
+# Outputs, service configuration, user inputs and temporary files.
+/results*/
+/output*/
+/jobs/
+/uploads/
+/logs/
+/tmp/
+*.log
+*.zip
+*.tar.gz
+*.bak
+*.backup*
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
+
+# Internal release review
+/RELEASE_REVIEW.md

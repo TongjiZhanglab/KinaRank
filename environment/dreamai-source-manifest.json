@@ -1,0 +1,730 @@
+{
+  "commit": "7e395b3a662d0ad129abcccfacf4b86a87b618f0",
+  "excluded_names": [
+    ".Rbuildignore",
+    ".Rproj.user",
+    ".git",
+    "NULL",
+    "_Rhistory"
+  ],
+  "excluded_suffixes": [
+    ".Rproj",
+    ".a",
+    ".dll",
+    ".dylib",
+    ".o",
+    ".so"
+  ],
+  "package": "DreamAI",
+  "patch_sha256": "c21ba17a4b23dbef6354f8977e663f0025068374c4c208ae98b93042a5ed76d0",
+  "upstream": "https://github.com/WangLab-MSSM/DreamAI.git",
+  "upstream_files": {
+    "DESCRIPTION": {
+      "bytes": 1405,
+      "sha256": "38c115f176b31abe37f94079a25428985dad6c3f21cbd0a45fb4660afaa2264f"
+    },
+    "NAMESPACE": {
+      "bytes": 274,
+      "sha256": "40c169da2d936be00027a4229aafc1f0214ea2bfc14a491cf46afda1234b1d98"
+    },
+    "R/Brinn.R": {
+      "bytes": 5450,
+      "sha256": "249202cf73298a5e7e455dbe26df203bde57f571beced2eeb3100b2ae9b62ff3"
+    },
+    "R/DreamAI_bagging.R": {
+      "bytes": 10794,
+      "sha256": "2006d7db14b7287996c9c17a36504309cdf9a3d5d89b9324e3bc701508636772"
+    },
+    "R/RegImpute.R": {
+      "bytes": 6836,
+      "sha256": "b08b8f964a756fa851ec4f809b82a57aba7cd3fb43410342ddd520476f8bb5aa"
+    },
+    "R/SpectroFM.R": {
+      "bytes": 1461,
+      "sha256": "c455cd773d692525d55eff374f5b12667c8c9d30f5737b2f2237802ef3f32522"
+    },
+    "R/baseline_imputation_functions.R": {
+      "bytes": 5496,
+      "sha256": "9a79c26cec04aab24a22edc44ec39f82a63d3c829512e6dcc18b2377795027ee"
+    },
+    "R/main.R": {
+      "bytes": 10724,
+      "sha256": "e503b58abc2703cc76bc8160e358bf9a5fa95185892018da212f2cc85f783c5b"
+    },
+    "R/wrapper.R": {
+      "bytes": 6754,
+      "sha256": "dda54f7b1e53ac260cb21c0c19dd2796e1dbc8ecaa93796d15cecbbd9632d50f"
+    },
+    "README.md": {
+      "bytes": 11756,
+      "sha256": "21346b310d377c4b6c0242081906442269077205fd1fe433a3e0cb61dcae51b5"
+    },
+    "_Rbuildignore": {
+      "bytes": 30,
+      "sha256": "943f0bb51000eca009a69314afbe77fcb3ba97b2c15a7b65f776a36a004ca202"
+    },
+    "data/datalist": {
+      "bytes": 27,
+      "sha256": "d335346f9723831d10517cc869b681768e2e507c8608d5002b5d8c122de3ccfb"
+    },
+    "data/datapnnl.RData": {
+      "bytes": 1841308,
+      "sha256": "14a890e3419260a33f0eee5fe7af8f8e55421f3b9cd8f055b2d5c65b69151194"
+    },
+    "data/datapnnl.csv": {
+      "bytes": 1841308,
+      "sha256": "14a890e3419260a33f0eee5fe7af8f8e55421f3b9cd8f055b2d5c65b69151194"
+    },
+    "inst/src/license.txt": {
+      "bytes": 35121,
+      "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+    },
+    "inst/src/src/fm_core/fm_data.h": {
+      "bytes": 909,
+      "sha256": "755cb9aada4d9c0f57ea66898c4c87f67eb03e85e785281ad5171e0a6034267b"
+    },
+    "inst/src/src/fm_core/fm_model.h": {
+      "bytes": 5776,
+      "sha256": "7b3d1d3dc7645c9e3194fa759b204ab256087512a30d3b333c6705d0f2421214"
+    },
+    "inst/src/src/fm_core/fm_sgd.h": {
+      "bytes": 4502,
+      "sha256": "8dde9e8acb874e95ad823da1613474fef1142c64dad027131d4421df80971700"
+    },
+    "inst/src/src/libfm/Makefile": {
+      "bytes": 561,
+      "sha256": "7a372163b8c7a80f4589c7ad70c0061ba267b41e5e80b379f2f87d230dee1976"
+    },
+    "inst/src/src/libfm/libfm.cpp": {
+      "bytes": 21746,
+      "sha256": "89460cf0738494a4a27d1d5b408f91bafeddd39e8549eff2bb2f2a7ad722c34d"
+    },
+    "inst/src/src/libfm/libfm1.cpp": {
+      "bytes": 21689,
+      "sha256": "7463618ad8228f4d4ce5faf69d2fcbbad3bb31a39b9dbbfbd63676ede58507e2"
+    },
+    "inst/src/src/libfm/src/Data.h": {
+      "bytes": 12763,
+      "sha256": "e87b6c1c56dbdd6854a021ac80f5f7cc6f124c85b0823d03591f1b08f4c5f700"
+    },
+    "inst/src/src/libfm/src/fm_learn.h": {
+      "bytes": 4736,
+      "sha256": "aff95662736163100af086129253c03f2fc7e0883d3d854c710499c015077329"
+    },
+    "inst/src/src/libfm/src/fm_learn_mcmc.h": {
+      "bytes": 40722,
+      "sha256": "9c179d7decf697f07a669470c5d30624497d809f1d661afc930e066405a3c857"
+    },
+    "inst/src/src/libfm/src/fm_learn_mcmc_simultaneous.h": {
+      "bytes": 14224,
+      "sha256": "011022d8ad9eaceed2877dbcf1a2f2dfde1dd07c64db706e753ddfa6e692452e"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd.h": {
+      "bytes": 2863,
+      "sha256": "9d4fb1009cb61189d8b7bb27cb0d4f87475fb8ddefd0e189b80a0bf763b19419"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd_element.h": {
+      "bytes": 2751,
+      "sha256": "fe17296fffe3d1b9e0c461916ea4f1816b60d2a049fe5d6e4dc8f223bf2a8dcb"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd_element_adapt_reg.h": {
+      "bytes": 12054,
+      "sha256": "df71f1fd4ef906761c42aed5175009d70339677131fb48c9912fb656a899ead2"
+    },
+    "inst/src/src/libfm/src/preprocessor.h": {
+      "bytes": 5870,
+      "sha256": "9d7874abd1a54a7ce3a0bdda8d582df7f690c48a53a5c5d0b40fbc5f421aaf8c"
+    },
+    "inst/src/src/libfm/src/preprocessor1.h": {
+      "bytes": 5463,
+      "sha256": "ae56b8f293b30e92bd532b28e1eb3614b22b56a0c3056cac3efaa0950b632690"
+    },
+    "inst/src/src/libfm/src/relation.h": {
+      "bytes": 4532,
+      "sha256": "5b4bd5d270731486c336ee9a08d9907cb655ba8fabc707022acd276267a428ea"
+    },
+    "inst/src/src/libfm/src/test.cpp": {
+      "bytes": 1613,
+      "sha256": "d8899a0b8fa47cdea88d7a557a6b57e43c2b2171b54d78f238bbff933a5e5b05"
+    },
+    "inst/src/src/libfm/tools/convert.cpp": {
+      "bytes": 7783,
+      "sha256": "1d73cacb67991f9cc129de3fd2aabf3ba77b0cc2d4ae8c25b3dcbd4c794640b7"
+    },
+    "inst/src/src/libfm/tools/transpose.cpp": {
+      "bytes": 7402,
+      "sha256": "3a1ff7c893a00efa034ed07a4f0527ad7cf1f69c40255c44847180cca01a5750"
+    },
+    "inst/src/src/util/cmdline.h": {
+      "bytes": 6925,
+      "sha256": "e325acf0b76cb7ca8fd91326e4b479c1a06de03cf259d4433d154516b5b00b9c"
+    },
+    "inst/src/src/util/fmatrix.h": {
+      "bytes": 9127,
+      "sha256": "74b4604f487766637afab6ddb32134aadea68e79d4bd22904c377bcca98602da"
+    },
+    "inst/src/src/util/matrix.h": {
+      "bytes": 10973,
+      "sha256": "103cbc2e2eca70d3605c7ad79190f4bcc3221fe0d42e51f66133f5209a63dd80"
+    },
+    "inst/src/src/util/memory.h": {
+      "bytes": 1833,
+      "sha256": "1e6f17ae6ecdab1781162004d399afa06b1945319abbe7ee26008ff0ac6338ff"
+    },
+    "inst/src/src/util/random.h": {
+      "bytes": 4768,
+      "sha256": "d6a544836e62f1c9c889116c11ed475c5b6be850a283f5c83f1d0e9798c04958"
+    },
+    "inst/src/src/util/rlog.h": {
+      "bytes": 2616,
+      "sha256": "1deb4451fbc436c7bfd9fa1879ed3f790616eee7b4b9c611a7ba89a6f8fe5eca"
+    },
+    "inst/src/src/util/smatrix.h": {
+      "bytes": 7198,
+      "sha256": "758ff87379dd4df37b122f418f27f0ddddfaa9a0ef7a9f70a82e8d9d5de198ef"
+    },
+    "inst/src/src/util/util.h": {
+      "bytes": 2503,
+      "sha256": "552dc9f3828615d6c3a38ccdee159b23c3a1e046d2362d32985073ca883d1226"
+    },
+    "man/DreamAI.Rd": {
+      "bytes": 3992,
+      "sha256": "8637ce2aedc864166d9e594a0b8262646a09c0a1bdfbeb1a358e8d8b4616a2f7"
+    },
+    "man/DreamAI_Bagging.Rd": {
+      "bytes": 5114,
+      "sha256": "7f4ec9cfba54f88c2f729c5b58902f8159c80de62f467178557cebbd49a809d6"
+    },
+    "man/backfill.Rd": {
+      "bytes": 468,
+      "sha256": "13a8422460c2d67a349067cd94bb5c810a29a803ec72fa06aa1151d5c3faa57b"
+    },
+    "man/bag.summary.Rd": {
+      "bytes": 1524,
+      "sha256": "60c0d0d9fbeb673ed225f79e92e759ce75315412a5d8d62d5a94469bfe83afbb"
+    },
+    "man/gamma.CV.Rd": {
+      "bytes": 480,
+      "sha256": "1b06509001e0e5588f00e47b2f2160b83ed66f3a6d21a263fe47645e9d9118df"
+    },
+    "man/impute.ADMIN.Rd": {
+      "bytes": 1123,
+      "sha256": "ae4ee6797944f561184b1964e15b54f64ba97a3f22cf41ad4ced10a2412f4f17"
+    },
+    "man/impute.Brinn.Rd": {
+      "bytes": 1018,
+      "sha256": "d685b71873b126786f06fb2a0d548e4ae5744b9618babd92312d5d402835ad0c"
+    },
+    "man/impute.KNN.Rd": {
+      "bytes": 728,
+      "sha256": "7721414679ccef18ed30fb44da7357927094c75b3e11e4c47d4e399e25b21aa5"
+    },
+    "man/impute.MF.Rd": {
+      "bytes": 1035,
+      "sha256": "bfe30120a9366eefd8523e2dfb6d797e3b2964bc23e2d2f71508b6316532b4f9"
+    },
+    "man/impute.RegImpute.Rd": {
+      "bytes": 1058,
+      "sha256": "85764d0bf654c404abfd5c00f160e7910249896ff8593c33d50ea1056c9f92dc"
+    },
+    "man/impute.SpectroFM.Rd": {
+      "bytes": 689,
+      "sha256": "7287bdc0e8149e324987da26479d129a28c1c2f36ee26783a64c007c2d1ad176"
+    },
+    "man/mc.IRNN.Rd": {
+      "bytes": 667,
+      "sha256": "b5b42f7797f12815280936b30beea48fb6b942082a44142de63f6df9438fdfdc"
+    },
+    "man/returnPresentIndices.Rd": {
+      "bytes": 642,
+      "sha256": "92b7079d2ef2ec2879132e99d3f3f2163333dd7b3eb6d655beb19ef077eef550"
+    },
+    "man/returnTargets.Rd": {
+      "bytes": 564,
+      "sha256": "4fb7a1193bb4d1d006455c1eff131be9c15279ccfa0b3dda6fb2e7f1481cf544"
+    },
+    "man/returnTestIndices.Rd": {
+      "bytes": 556,
+      "sha256": "b526cc25caf5b89d7c9ab3423e20df78effec68016ad7390b554fc839e42889f"
+    },
+    "man/returnTestSet.Rd": {
+      "bytes": 498,
+      "sha256": "321d5cb0beb34dec567998026d3b91a498637df6f2d0b2b5c538d1e607675d59"
+    },
+    "man/returnTrainingSet.Rd": {
+      "bytes": 587,
+      "sha256": "f7113c674ba3f32189f3959da89e3fa54ef427d991158c6ada7abfb9c28d334e"
+    },
+    "src/dummy.cpp": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/license.txt": {
+      "bytes": 35121,
+      "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+    },
+    "src/src/fm_core/fm_data.h": {
+      "bytes": 909,
+      "sha256": "755cb9aada4d9c0f57ea66898c4c87f67eb03e85e785281ad5171e0a6034267b"
+    },
+    "src/src/fm_core/fm_model.h": {
+      "bytes": 5776,
+      "sha256": "7b3d1d3dc7645c9e3194fa759b204ab256087512a30d3b333c6705d0f2421214"
+    },
+    "src/src/fm_core/fm_sgd.h": {
+      "bytes": 4502,
+      "sha256": "8dde9e8acb874e95ad823da1613474fef1142c64dad027131d4421df80971700"
+    },
+    "src/src/libfm/Makefile": {
+      "bytes": 561,
+      "sha256": "7a372163b8c7a80f4589c7ad70c0061ba267b41e5e80b379f2f87d230dee1976"
+    },
+    "src/src/libfm/libfm.cpp": {
+      "bytes": 21235,
+      "sha256": "06845c6038f4cf090aeaf365a4a0161e191d909acfb86cf8a83238696bf2d4d9"
+    },
+    "src/src/libfm/libfm1.cpp": {
+      "bytes": 21179,
+      "sha256": "6f66c1aa1bab9c029c5de449438801f4239d14a881415906139e49781d97ccbe"
+    },
+    "src/src/libfm/src/Data.h": {
+      "bytes": 12763,
+      "sha256": "e87b6c1c56dbdd6854a021ac80f5f7cc6f124c85b0823d03591f1b08f4c5f700"
+    },
+    "src/src/libfm/src/fm_learn.h": {
+      "bytes": 4736,
+      "sha256": "aff95662736163100af086129253c03f2fc7e0883d3d854c710499c015077329"
+    },
+    "src/src/libfm/src/fm_learn_mcmc.h": {
+      "bytes": 40722,
+      "sha256": "9c179d7decf697f07a669470c5d30624497d809f1d661afc930e066405a3c857"
+    },
+    "src/src/libfm/src/fm_learn_mcmc_simultaneous.h": {
+      "bytes": 14224,
+      "sha256": "011022d8ad9eaceed2877dbcf1a2f2dfde1dd07c64db706e753ddfa6e692452e"
+    },
+    "src/src/libfm/src/fm_learn_sgd.h": {
+      "bytes": 2863,
+      "sha256": "9d4fb1009cb61189d8b7bb27cb0d4f87475fb8ddefd0e189b80a0bf763b19419"
+    },
+    "src/src/libfm/src/fm_learn_sgd_element.h": {
+      "bytes": 2751,
+      "sha256": "fe17296fffe3d1b9e0c461916ea4f1816b60d2a049fe5d6e4dc8f223bf2a8dcb"
+    },
+    "src/src/libfm/src/fm_learn_sgd_element_adapt_reg.h": {
+      "bytes": 12054,
+      "sha256": "df71f1fd4ef906761c42aed5175009d70339677131fb48c9912fb656a899ead2"
+    },
+    "src/src/libfm/src/preprocessor.h": {
+      "bytes": 5630,
+      "sha256": "b03a493f424292c2338c8a780f838fdd91cef2e807b2b5bb8f47be655d5a0fc4"
+    },
+    "src/src/libfm/src/preprocessor1.h": {
+      "bytes": 5463,
+      "sha256": "ae56b8f293b30e92bd532b28e1eb3614b22b56a0c3056cac3efaa0950b632690"
+    },
+    "src/src/libfm/src/relation.h": {
+      "bytes": 4532,
+      "sha256": "5b4bd5d270731486c336ee9a08d9907cb655ba8fabc707022acd276267a428ea"
+    },
+    "src/src/libfm/src/test.cpp": {
+      "bytes": 1613,
+      "sha256": "d8899a0b8fa47cdea88d7a557a6b57e43c2b2171b54d78f238bbff933a5e5b05"
+    },
+    "src/src/libfm/tools/convert.cpp": {
+      "bytes": 7783,
+      "sha256": "1d73cacb67991f9cc129de3fd2aabf3ba77b0cc2d4ae8c25b3dcbd4c794640b7"
+    },
+    "src/src/libfm/tools/transpose.cpp": {
+      "bytes": 7402,
+      "sha256": "3a1ff7c893a00efa034ed07a4f0527ad7cf1f69c40255c44847180cca01a5750"
+    },
+    "src/src/util/cmdline.h": {
+      "bytes": 6925,
+      "sha256": "e325acf0b76cb7ca8fd91326e4b479c1a06de03cf259d4433d154516b5b00b9c"
+    },
+    "src/src/util/fmatrix.h": {
+      "bytes": 9127,
+      "sha256": "74b4604f487766637afab6ddb32134aadea68e79d4bd22904c377bcca98602da"
+    },
+    "src/src/util/matrix.h": {
+      "bytes": 10973,
+      "sha256": "103cbc2e2eca70d3605c7ad79190f4bcc3221fe0d42e51f66133f5209a63dd80"
+    },
+    "src/src/util/memory.h": {
+      "bytes": 1833,
+      "sha256": "1e6f17ae6ecdab1781162004d399afa06b1945319abbe7ee26008ff0ac6338ff"
+    },
+    "src/src/util/random.h": {
+      "bytes": 4768,
+      "sha256": "d6a544836e62f1c9c889116c11ed475c5b6be850a283f5c83f1d0e9798c04958"
+    },
+    "src/src/util/rlog.h": {
+      "bytes": 2616,
+      "sha256": "1deb4451fbc436c7bfd9fa1879ed3f790616eee7b4b9c611a7ba89a6f8fe5eca"
+    },
+    "src/src/util/smatrix.h": {
+      "bytes": 7198,
+      "sha256": "758ff87379dd4df37b122f418f27f0ddddfaa9a0ef7a9f70a82e8d9d5de198ef"
+    },
+    "src/src/util/util.h": {
+      "bytes": 2503,
+      "sha256": "552dc9f3828615d6c3a38ccdee159b23c3a1e046d2362d32985073ca883d1226"
+    }
+  },
+  "validated_files": {
+    "DESCRIPTION": {
+      "bytes": 1405,
+      "sha256": "38c115f176b31abe37f94079a25428985dad6c3f21cbd0a45fb4660afaa2264f"
+    },
+    "NAMESPACE": {
+      "bytes": 274,
+      "sha256": "40c169da2d936be00027a4229aafc1f0214ea2bfc14a491cf46afda1234b1d98"
+    },
+    "R/Brinn.R": {
+      "bytes": 5497,
+      "sha256": "7480d4e7be1ef406e74641044cec441d879faeb34f47a9d5bf919e6cd49607fb"
+    },
+    "R/DreamAI_bagging.R": {
+      "bytes": 12008,
+      "sha256": "358d8a8e0422bd04b5d1e58972f750335552bb3356d84b95d18b2b98a1fa2a11"
+    },
+    "R/RegImpute.R": {
+      "bytes": 6879,
+      "sha256": "1da837a9282d48d112e2542a400ed62701c78acb94981af83ea8268212e3c8ed"
+    },
+    "R/SpectroFM.R": {
+      "bytes": 1461,
+      "sha256": "c455cd773d692525d55eff374f5b12667c8c9d30f5737b2f2237802ef3f32522"
+    },
+    "R/baseline_imputation_functions.R": {
+      "bytes": 5496,
+      "sha256": "9a79c26cec04aab24a22edc44ec39f82a63d3c829512e6dcc18b2377795027ee"
+    },
+    "R/main.R": {
+      "bytes": 10924,
+      "sha256": "bc2651b7be4bf2d719e3d69bb9e36446fba82f1f2cda3c68af888f01820bcad3"
+    },
+    "R/wrapper.R": {
+      "bytes": 6754,
+      "sha256": "dda54f7b1e53ac260cb21c0c19dd2796e1dbc8ecaa93796d15cecbbd9632d50f"
+    },
+    "README.md": {
+      "bytes": 11756,
+      "sha256": "21346b310d377c4b6c0242081906442269077205fd1fe433a3e0cb61dcae51b5"
+    },
+    "_Rbuildignore": {
+      "bytes": 30,
+      "sha256": "943f0bb51000eca009a69314afbe77fcb3ba97b2c15a7b65f776a36a004ca202"
+    },
+    "data/datalist": {
+      "bytes": 27,
+      "sha256": "d335346f9723831d10517cc869b681768e2e507c8608d5002b5d8c122de3ccfb"
+    },
+    "data/datapnnl.RData": {
+      "bytes": 1841308,
+      "sha256": "14a890e3419260a33f0eee5fe7af8f8e55421f3b9cd8f055b2d5c65b69151194"
+    },
+    "data/datapnnl.csv": {
+      "bytes": 1841308,
+      "sha256": "14a890e3419260a33f0eee5fe7af8f8e55421f3b9cd8f055b2d5c65b69151194"
+    },
+    "inst/src/license.txt": {
+      "bytes": 35121,
+      "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+    },
+    "inst/src/src/fm_core/fm_data.h": {
+      "bytes": 909,
+      "sha256": "755cb9aada4d9c0f57ea66898c4c87f67eb03e85e785281ad5171e0a6034267b"
+    },
+    "inst/src/src/fm_core/fm_model.h": {
+      "bytes": 5776,
+      "sha256": "7b3d1d3dc7645c9e3194fa759b204ab256087512a30d3b333c6705d0f2421214"
+    },
+    "inst/src/src/fm_core/fm_sgd.h": {
+      "bytes": 4502,
+      "sha256": "8dde9e8acb874e95ad823da1613474fef1142c64dad027131d4421df80971700"
+    },
+    "inst/src/src/libfm/Makefile": {
+      "bytes": 561,
+      "sha256": "7a372163b8c7a80f4589c7ad70c0061ba267b41e5e80b379f2f87d230dee1976"
+    },
+    "inst/src/src/libfm/libfm.cpp": {
+      "bytes": 21746,
+      "sha256": "89460cf0738494a4a27d1d5b408f91bafeddd39e8549eff2bb2f2a7ad722c34d"
+    },
+    "inst/src/src/libfm/libfm1.cpp": {
+      "bytes": 21689,
+      "sha256": "7463618ad8228f4d4ce5faf69d2fcbbad3bb31a39b9dbbfbd63676ede58507e2"
+    },
+    "inst/src/src/libfm/src/Data.h": {
+      "bytes": 12763,
+      "sha256": "e87b6c1c56dbdd6854a021ac80f5f7cc6f124c85b0823d03591f1b08f4c5f700"
+    },
+    "inst/src/src/libfm/src/fm_learn.h": {
+      "bytes": 4736,
+      "sha256": "aff95662736163100af086129253c03f2fc7e0883d3d854c710499c015077329"
+    },
+    "inst/src/src/libfm/src/fm_learn_mcmc.h": {
+      "bytes": 40722,
+      "sha256": "9c179d7decf697f07a669470c5d30624497d809f1d661afc930e066405a3c857"
+    },
+    "inst/src/src/libfm/src/fm_learn_mcmc_simultaneous.h": {
+      "bytes": 14224,
+      "sha256": "011022d8ad9eaceed2877dbcf1a2f2dfde1dd07c64db706e753ddfa6e692452e"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd.h": {
+      "bytes": 2863,
+      "sha256": "9d4fb1009cb61189d8b7bb27cb0d4f87475fb8ddefd0e189b80a0bf763b19419"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd_element.h": {
+      "bytes": 2751,
+      "sha256": "fe17296fffe3d1b9e0c461916ea4f1816b60d2a049fe5d6e4dc8f223bf2a8dcb"
+    },
+    "inst/src/src/libfm/src/fm_learn_sgd_element_adapt_reg.h": {
+      "bytes": 12054,
+      "sha256": "df71f1fd4ef906761c42aed5175009d70339677131fb48c9912fb656a899ead2"
+    },
+    "inst/src/src/libfm/src/preprocessor.h": {
+      "bytes": 5870,
+      "sha256": "9d7874abd1a54a7ce3a0bdda8d582df7f690c48a53a5c5d0b40fbc5f421aaf8c"
+    },
+    "inst/src/src/libfm/src/preprocessor1.h": {
+      "bytes": 5463,
+      "sha256": "ae56b8f293b30e92bd532b28e1eb3614b22b56a0c3056cac3efaa0950b632690"
+    },
+    "inst/src/src/libfm/src/relation.h": {
+      "bytes": 4532,
+      "sha256": "5b4bd5d270731486c336ee9a08d9907cb655ba8fabc707022acd276267a428ea"
+    },
+    "inst/src/src/libfm/src/test.cpp": {
+      "bytes": 1613,
+      "sha256": "d8899a0b8fa47cdea88d7a557a6b57e43c2b2171b54d78f238bbff933a5e5b05"
+    },
+    "inst/src/src/libfm/tools/convert.cpp": {
+      "bytes": 7783,
+      "sha256": "1d73cacb67991f9cc129de3fd2aabf3ba77b0cc2d4ae8c25b3dcbd4c794640b7"
+    },
+    "inst/src/src/libfm/tools/transpose.cpp": {
+      "bytes": 7402,
+      "sha256": "3a1ff7c893a00efa034ed07a4f0527ad7cf1f69c40255c44847180cca01a5750"
+    },
+    "inst/src/src/util/cmdline.h": {
+      "bytes": 6925,
+      "sha256": "e325acf0b76cb7ca8fd91326e4b479c1a06de03cf259d4433d154516b5b00b9c"
+    },
+    "inst/src/src/util/fmatrix.h": {
+      "bytes": 9127,
+      "sha256": "74b4604f487766637afab6ddb32134aadea68e79d4bd22904c377bcca98602da"
+    },
+    "inst/src/src/util/matrix.h": {
+      "bytes": 10973,
+      "sha256": "103cbc2e2eca70d3605c7ad79190f4bcc3221fe0d42e51f66133f5209a63dd80"
+    },
+    "inst/src/src/util/memory.h": {
+      "bytes": 1833,
+      "sha256": "1e6f17ae6ecdab1781162004d399afa06b1945319abbe7ee26008ff0ac6338ff"
+    },
+    "inst/src/src/util/random.h": {
+      "bytes": 4768,
+      "sha256": "d6a544836e62f1c9c889116c11ed475c5b6be850a283f5c83f1d0e9798c04958"
+    },
+    "inst/src/src/util/rlog.h": {
+      "bytes": 2616,
+      "sha256": "1deb4451fbc436c7bfd9fa1879ed3f790616eee7b4b9c611a7ba89a6f8fe5eca"
+    },
+    "inst/src/src/util/smatrix.h": {
+      "bytes": 7198,
+      "sha256": "758ff87379dd4df37b122f418f27f0ddddfaa9a0ef7a9f70a82e8d9d5de198ef"
+    },
+    "inst/src/src/util/util.h": {
+      "bytes": 2503,
+      "sha256": "552dc9f3828615d6c3a38ccdee159b23c3a1e046d2362d32985073ca883d1226"
+    },
+    "man/DreamAI.Rd": {
+      "bytes": 3992,
+      "sha256": "8637ce2aedc864166d9e594a0b8262646a09c0a1bdfbeb1a358e8d8b4616a2f7"
+    },
+    "man/DreamAI_Bagging.Rd": {
+      "bytes": 5114,
+      "sha256": "7f4ec9cfba54f88c2f729c5b58902f8159c80de62f467178557cebbd49a809d6"
+    },
+    "man/backfill.Rd": {
+      "bytes": 468,
+      "sha256": "13a8422460c2d67a349067cd94bb5c810a29a803ec72fa06aa1151d5c3faa57b"
+    },
+    "man/bag.summary.Rd": {
+      "bytes": 1524,
+      "sha256": "60c0d0d9fbeb673ed225f79e92e759ce75315412a5d8d62d5a94469bfe83afbb"
+    },
+    "man/gamma.CV.Rd": {
+      "bytes": 480,
+      "sha256": "1b06509001e0e5588f00e47b2f2160b83ed66f3a6d21a263fe47645e9d9118df"
+    },
+    "man/impute.ADMIN.Rd": {
+      "bytes": 1123,
+      "sha256": "ae4ee6797944f561184b1964e15b54f64ba97a3f22cf41ad4ced10a2412f4f17"
+    },
+    "man/impute.Brinn.Rd": {
+      "bytes": 1018,
+      "sha256": "d685b71873b126786f06fb2a0d548e4ae5744b9618babd92312d5d402835ad0c"
+    },
+    "man/impute.KNN.Rd": {
+      "bytes": 728,
+      "sha256": "7721414679ccef18ed30fb44da7357927094c75b3e11e4c47d4e399e25b21aa5"
+    },
+    "man/impute.MF.Rd": {
+      "bytes": 1035,
+      "sha256": "bfe30120a9366eefd8523e2dfb6d797e3b2964bc23e2d2f71508b6316532b4f9"
+    },
+    "man/impute.RegImpute.Rd": {
+      "bytes": 1058,
+      "sha256": "85764d0bf654c404abfd5c00f160e7910249896ff8593c33d50ea1056c9f92dc"
+    },
+    "man/impute.SpectroFM.Rd": {
+      "bytes": 689,
+      "sha256": "7287bdc0e8149e324987da26479d129a28c1c2f36ee26783a64c007c2d1ad176"
+    },
+    "man/mc.IRNN.Rd": {
+      "bytes": 667,
+      "sha256": "b5b42f7797f12815280936b30beea48fb6b942082a44142de63f6df9438fdfdc"
+    },
+    "man/returnPresentIndices.Rd": {
+      "bytes": 642,
+      "sha256": "92b7079d2ef2ec2879132e99d3f3f2163333dd7b3eb6d655beb19ef077eef550"
+    },
+    "man/returnTargets.Rd": {
+      "bytes": 564,
+      "sha256": "4fb7a1193bb4d1d006455c1eff131be9c15279ccfa0b3dda6fb2e7f1481cf544"
+    },
+    "man/returnTestIndices.Rd": {
+      "bytes": 556,
+      "sha256": "b526cc25caf5b89d7c9ab3423e20df78effec68016ad7390b554fc839e42889f"
+    },
+    "man/returnTestSet.Rd": {
+      "bytes": 498,
+      "sha256": "321d5cb0beb34dec567998026d3b91a498637df6f2d0b2b5c538d1e607675d59"
+    },
+    "man/returnTrainingSet.Rd": {
+      "bytes": 587,
+      "sha256": "f7113c674ba3f32189f3959da89e3fa54ef427d991158c6ada7abfb9c28d334e"
+    },
+    "src/dummy.cpp": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "src/license.txt": {
+      "bytes": 35121,
+      "sha256": "e1c0ad728983d8a57335e52cf1064f1affd1d454173d8cebd3ed8b4a72b48704"
+    },
+    "src/src/fm_core/fm_data.h": {
+      "bytes": 909,
+      "sha256": "755cb9aada4d9c0f57ea66898c4c87f67eb03e85e785281ad5171e0a6034267b"
+    },
+    "src/src/fm_core/fm_model.h": {
+      "bytes": 5776,
+      "sha256": "7b3d1d3dc7645c9e3194fa759b204ab256087512a30d3b333c6705d0f2421214"
+    },
+    "src/src/fm_core/fm_sgd.h": {
+      "bytes": 4502,
+      "sha256": "8dde9e8acb874e95ad823da1613474fef1142c64dad027131d4421df80971700"
+    },
+    "src/src/libfm/Makefile": {
+      "bytes": 561,
+      "sha256": "7a372163b8c7a80f4589c7ad70c0061ba267b41e5e80b379f2f87d230dee1976"
+    },
+    "src/src/libfm/libfm.cpp": {
+      "bytes": 21235,
+      "sha256": "06845c6038f4cf090aeaf365a4a0161e191d909acfb86cf8a83238696bf2d4d9"
+    },
+    "src/src/libfm/libfm1.cpp": {
+      "bytes": 21179,
+      "sha256": "6f66c1aa1bab9c029c5de449438801f4239d14a881415906139e49781d97ccbe"
+    },
+    "src/src/libfm/src/Data.h": {
+      "bytes": 12763,
+      "sha256": "e87b6c1c56dbdd6854a021ac80f5f7cc6f124c85b0823d03591f1b08f4c5f700"
+    },
+    "src/src/libfm/src/fm_learn.h": {
+      "bytes": 4736,
+      "sha256": "aff95662736163100af086129253c03f2fc7e0883d3d854c710499c015077329"
+    },
+    "src/src/libfm/src/fm_learn_mcmc.h": {
+      "bytes": 40722,
+      "sha256": "9c179d7decf697f07a669470c5d30624497d809f1d661afc930e066405a3c857"
+    },
+    "src/src/libfm/src/fm_learn_mcmc_simultaneous.h": {
+      "bytes": 14224,
+      "sha256": "011022d8ad9eaceed2877dbcf1a2f2dfde1dd07c64db706e753ddfa6e692452e"
+    },
+    "src/src/libfm/src/fm_learn_sgd.h": {
+      "bytes": 2863,
+      "sha256": "9d4fb1009cb61189d8b7bb27cb0d4f87475fb8ddefd0e189b80a0bf763b19419"
+    },
+    "src/src/libfm/src/fm_learn_sgd_element.h": {
+      "bytes": 2751,
+      "sha256": "fe17296fffe3d1b9e0c461916ea4f1816b60d2a049fe5d6e4dc8f223bf2a8dcb"
+    },
+    "src/src/libfm/src/fm_learn_sgd_element_adapt_reg.h": {
+      "bytes": 12054,
+      "sha256": "df71f1fd4ef906761c42aed5175009d70339677131fb48c9912fb656a899ead2"
+    },
+    "src/src/libfm/src/preprocessor.h": {
+      "bytes": 5630,
+      "sha256": "b03a493f424292c2338c8a780f838fdd91cef2e807b2b5bb8f47be655d5a0fc4"
+    },
+    "src/src/libfm/src/preprocessor1.h": {
+      "bytes": 5463,
+      "sha256": "ae56b8f293b30e92bd532b28e1eb3614b22b56a0c3056cac3efaa0950b632690"
+    },
+    "src/src/libfm/src/relation.h": {
+      "bytes": 4532,
+      "sha256": "5b4bd5d270731486c336ee9a08d9907cb655ba8fabc707022acd276267a428ea"
+    },
+    "src/src/libfm/src/test.cpp": {
+      "bytes": 1613,
+      "sha256": "d8899a0b8fa47cdea88d7a557a6b57e43c2b2171b54d78f238bbff933a5e5b05"
+    },
+    "src/src/libfm/tools/convert.cpp": {
+      "bytes": 7783,
+      "sha256": "1d73cacb67991f9cc129de3fd2aabf3ba77b0cc2d4ae8c25b3dcbd4c794640b7"
+    },
+    "src/src/libfm/tools/transpose.cpp": {
+      "bytes": 7402,
+      "sha256": "3a1ff7c893a00efa034ed07a4f0527ad7cf1f69c40255c44847180cca01a5750"
+    },
+    "src/src/util/cmdline.h": {
+      "bytes": 6925,
+      "sha256": "e325acf0b76cb7ca8fd91326e4b479c1a06de03cf259d4433d154516b5b00b9c"
+    },
+    "src/src/util/fmatrix.h": {
+      "bytes": 9127,
+      "sha256": "74b4604f487766637afab6ddb32134aadea68e79d4bd22904c377bcca98602da"
+    },
+    "src/src/util/matrix.h": {
+      "bytes": 10973,
+      "sha256": "103cbc2e2eca70d3605c7ad79190f4bcc3221fe0d42e51f66133f5209a63dd80"
+    },
+    "src/src/util/memory.h": {
+      "bytes": 1833,
+      "sha256": "1e6f17ae6ecdab1781162004d399afa06b1945319abbe7ee26008ff0ac6338ff"
+    },
+    "src/src/util/random.h": {
+      "bytes": 4768,
+      "sha256": "d6a544836e62f1c9c889116c11ed475c5b6be850a283f5c83f1d0e9798c04958"
+    },
+    "src/src/util/rlog.h": {
+      "bytes": 2616,
+      "sha256": "1deb4451fbc436c7bfd9fa1879ed3f790616eee7b4b9c611a7ba89a6f8fe5eca"
+    },
+    "src/src/util/smatrix.h": {
+      "bytes": 7198,
+      "sha256": "758ff87379dd4df37b122f418f27f0ddddfaa9a0ef7a9f70a82e8d9d5de198ef"
+    },
+    "src/src/util/util.h": {
+      "bytes": 2503,
+      "sha256": "552dc9f3828615d6c3a38ccdee159b23c3a1e046d2362d32985073ca883d1226"
+    }
+  },
+  "version": "0.1.0"
+}

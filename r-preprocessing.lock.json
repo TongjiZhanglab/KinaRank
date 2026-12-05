@@ -1,0 +1,710 @@
+{
+  "R": "4.5.3",
+  "Bioconductor": "3.22",
+  "packages": [
+    {
+      "Package": "annotate",
+      "Version": "1.88.0"
+    },
+    {
+      "Package": "AnnotationDbi",
+      "Version": "1.72.0"
+    },
+    {
+      "Package": "askpass",
+      "Version": "1.2.1"
+    },
+    {
+      "Package": "base64enc",
+      "Version": "0.1-6"
+    },
+    {
+      "Package": "BH",
+      "Version": "1.90.0-1"
+    },
+    {
+      "Package": "Biobase",
+      "Version": "2.70.0"
+    },
+    {
+      "Package": "BiocGenerics",
+      "Version": "0.56.0"
+    },
+    {
+      "Package": "BiocManager",
+      "Version": "1.30.27"
+    },
+    {
+      "Package": "BiocParallel",
+      "Version": "1.44.0"
+    },
+    {
+      "Package": "BiocVersion",
+      "Version": "3.22.0"
+    },
+    {
+      "Package": "Biostrings",
+      "Version": "2.78.0"
+    },
+    {
+      "Package": "bit",
+      "Version": "4.6.0"
+    },
+    {
+      "Package": "bit64",
+      "Version": "4.8.6"
+    },
+    {
+      "Package": "blob",
+      "Version": "1.3.0"
+    },
+    {
+      "Package": "brew",
+      "Version": "1.0-10"
+    },
+    {
+      "Package": "brio",
+      "Version": "1.1.5"
+    },
+    {
+      "Package": "bslib",
+      "Version": "0.12.0"
+    },
+    {
+      "Package": "cachem",
+      "Version": "1.1.0"
+    },
+    {
+      "Package": "callr",
+      "Version": "3.8.0"
+    },
+    {
+      "Package": "cli",
+      "Version": "3.6.6"
+    },
+    {
+      "Package": "clipr",
+      "Version": "0.8.1"
+    },
+    {
+      "Package": "commonmark",
+      "Version": "2.0.0"
+    },
+    {
+      "Package": "cpp11",
+      "Version": "0.5.5"
+    },
+    {
+      "Package": "crayon",
+      "Version": "1.5.3"
+    },
+    {
+      "Package": "credentials",
+      "Version": "2.0.3"
+    },
+    {
+      "Package": "curl",
+      "Version": "8.1.0"
+    },
+    {
+      "Package": "DBI",
+      "Version": "1.3.0"
+    },
+    {
+      "Package": "desc",
+      "Version": "1.4.3"
+    },
+    {
+      "Package": "devtools",
+      "Version": "2.5.2"
+    },
+    {
+      "Package": "diffobj",
+      "Version": "0.3.10"
+    },
+    {
+      "Package": "digest",
+      "Version": "0.6.39"
+    },
+    {
+      "Package": "doRNG",
+      "Version": "1.8.6.3"
+    },
+    {
+      "Package": "downlit",
+      "Version": "0.4.5"
+    },
+    {
+      "Package": "DreamAI",
+      "Version": "0.1.0"
+    },
+    {
+      "Package": "edgeR",
+      "Version": "4.8.2"
+    },
+    {
+      "Package": "ellipsis",
+      "Version": "0.3.3"
+    },
+    {
+      "Package": "evaluate",
+      "Version": "1.0.5"
+    },
+    {
+      "Package": "fansi",
+      "Version": "1.0.7"
+    },
+    {
+      "Package": "fastmap",
+      "Version": "1.2.0"
+    },
+    {
+      "Package": "fontawesome",
+      "Version": "0.5.3"
+    },
+    {
+      "Package": "foreach",
+      "Version": "1.5.2"
+    },
+    {
+      "Package": "formatR",
+      "Version": "1.14"
+    },
+    {
+      "Package": "fs",
+      "Version": "2.1.0"
+    },
+    {
+      "Package": "futile.logger",
+      "Version": "1.4.9"
+    },
+    {
+      "Package": "futile.options",
+      "Version": "1.0.1"
+    },
+    {
+      "Package": "genefilter",
+      "Version": "1.92.0"
+    },
+    {
+      "Package": "generics",
+      "Version": "0.1.4"
+    },
+    {
+      "Package": "gert",
+      "Version": "2.5.0"
+    },
+    {
+      "Package": "gh",
+      "Version": "1.6.1"
+    },
+    {
+      "Package": "gitcreds",
+      "Version": "0.1.2"
+    },
+    {
+      "Package": "glmnet",
+      "Version": "5.2"
+    },
+    {
+      "Package": "glue",
+      "Version": "1.8.1"
+    },
+    {
+      "Package": "highr",
+      "Version": "0.12"
+    },
+    {
+      "Package": "htmltools",
+      "Version": "0.5.9"
+    },
+    {
+      "Package": "htmlwidgets",
+      "Version": "1.6.4"
+    },
+    {
+      "Package": "httpuv",
+      "Version": "1.6.17"
+    },
+    {
+      "Package": "httr",
+      "Version": "1.4.9"
+    },
+    {
+      "Package": "httr2",
+      "Version": "1.3.0"
+    },
+    {
+      "Package": "impute",
+      "Version": "1.84.0"
+    },
+    {
+      "Package": "ini",
+      "Version": "0.3.1"
+    },
+    {
+      "Package": "IRanges",
+      "Version": "2.44.0"
+    },
+    {
+      "Package": "iterators",
+      "Version": "1.0.14"
+    },
+    {
+      "Package": "itertools",
+      "Version": "0.1-3"
+    },
+    {
+      "Package": "jquerylib",
+      "Version": "0.1.4"
+    },
+    {
+      "Package": "jsonlite",
+      "Version": "2.0.0"
+    },
+    {
+      "Package": "KEGGREST",
+      "Version": "1.50.0"
+    },
+    {
+      "Package": "knitr",
+      "Version": "1.52"
+    },
+    {
+      "Package": "lambda.r",
+      "Version": "1.2.6"
+    },
+    {
+      "Package": "later",
+      "Version": "1.4.8"
+    },
+    {
+      "Package": "lifecycle",
+      "Version": "1.0.5"
+    },
+    {
+      "Package": "limma",
+      "Version": "3.66.0"
+    },
+    {
+      "Package": "locfit",
+      "Version": "1.5-9.12"
+    },
+    {
+      "Package": "magrittr",
+      "Version": "2.0.5"
+    },
+    {
+      "Package": "MatrixGenerics",
+      "Version": "1.22.0"
+    },
+    {
+      "Package": "matrixStats",
+      "Version": "1.5.0"
+    },
+    {
+      "Package": "memoise",
+      "Version": "2.0.1"
+    },
+    {
+      "Package": "mime",
+      "Version": "0.13"
+    },
+    {
+      "Package": "miniUI",
+      "Version": "0.1.2"
+    },
+    {
+      "Package": "missForest",
+      "Version": "1.6.1"
+    },
+    {
+      "Package": "openssl",
+      "Version": "2.5.0"
+    },
+    {
+      "Package": "otel",
+      "Version": "0.3.0"
+    },
+    {
+      "Package": "pak",
+      "Version": "0.11.2"
+    },
+    {
+      "Package": "pillar",
+      "Version": "1.11.1"
+    },
+    {
+      "Package": "pkgbuild",
+      "Version": "1.4.8"
+    },
+    {
+      "Package": "pkgconfig",
+      "Version": "2.0.3"
+    },
+    {
+      "Package": "pkgdown",
+      "Version": "2.2.1"
+    },
+    {
+      "Package": "pkgload",
+      "Version": "1.5.3"
+    },
+    {
+      "Package": "png",
+      "Version": "0.1-9"
+    },
+    {
+      "Package": "praise",
+      "Version": "1.0.0"
+    },
+    {
+      "Package": "prettyunits",
+      "Version": "1.2.0"
+    },
+    {
+      "Package": "processx",
+      "Version": "3.9.0"
+    },
+    {
+      "Package": "profvis",
+      "Version": "0.4.0"
+    },
+    {
+      "Package": "promises",
+      "Version": "1.5.0"
+    },
+    {
+      "Package": "ps",
+      "Version": "1.9.3"
+    },
+    {
+      "Package": "purrr",
+      "Version": "1.2.2"
+    },
+    {
+      "Package": "R6",
+      "Version": "2.6.1"
+    },
+    {
+      "Package": "ragg",
+      "Version": "1.5.2"
+    },
+    {
+      "Package": "randomForest",
+      "Version": "4.7-1.2"
+    },
+    {
+      "Package": "ranger",
+      "Version": "0.18.0"
+    },
+    {
+      "Package": "rappdirs",
+      "Version": "0.3.4"
+    },
+    {
+      "Package": "rbibutils",
+      "Version": "2.4.1"
+    },
+    {
+      "Package": "rcmdcheck",
+      "Version": "1.4.0"
+    },
+    {
+      "Package": "Rcpp",
+      "Version": "1.1.2"
+    },
+    {
+      "Package": "RcppEigen",
+      "Version": "0.3.4.0.2"
+    },
+    {
+      "Package": "Rdpack",
+      "Version": "2.6.6"
+    },
+    {
+      "Package": "rdtools",
+      "Version": "0.1.0"
+    },
+    {
+      "Package": "remotes",
+      "Version": "2.5.0"
+    },
+    {
+      "Package": "rlang",
+      "Version": "1.3.0"
+    },
+    {
+      "Package": "rmarkdown",
+      "Version": "2.32"
+    },
+    {
+      "Package": "rngtools",
+      "Version": "1.5.2"
+    },
+    {
+      "Package": "roxygen2",
+      "Version": "8.1.1"
+    },
+    {
+      "Package": "rprojroot",
+      "Version": "2.1.1"
+    },
+    {
+      "Package": "RSQLite",
+      "Version": "3.53.3"
+    },
+    {
+      "Package": "rstudioapi",
+      "Version": "0.19.0"
+    },
+    {
+      "Package": "rversions",
+      "Version": "3.0.0"
+    },
+    {
+      "Package": "S4Vectors",
+      "Version": "0.48.1"
+    },
+    {
+      "Package": "sass",
+      "Version": "0.4.10"
+    },
+    {
+      "Package": "Seqinfo",
+      "Version": "1.0.0"
+    },
+    {
+      "Package": "sessioninfo",
+      "Version": "1.2.4"
+    },
+    {
+      "Package": "shape",
+      "Version": "1.4.6.1"
+    },
+    {
+      "Package": "shiny",
+      "Version": "1.14.0"
+    },
+    {
+      "Package": "snow",
+      "Version": "0.4-4"
+    },
+    {
+      "Package": "sourcetools",
+      "Version": "0.1.7-2"
+    },
+    {
+      "Package": "statmod",
+      "Version": "1.5.2"
+    },
+    {
+      "Package": "stringi",
+      "Version": "1.8.9"
+    },
+    {
+      "Package": "sva",
+      "Version": "3.58.0"
+    },
+    {
+      "Package": "sys",
+      "Version": "3.4.3"
+    },
+    {
+      "Package": "systemfonts",
+      "Version": "1.3.2"
+    },
+    {
+      "Package": "testthat",
+      "Version": "3.3.2"
+    },
+    {
+      "Package": "textshaping",
+      "Version": "1.0.5"
+    },
+    {
+      "Package": "tibble",
+      "Version": "3.3.1"
+    },
+    {
+      "Package": "tinytex",
+      "Version": "0.61"
+    },
+    {
+      "Package": "urlchecker",
+      "Version": "2.0.0"
+    },
+    {
+      "Package": "usethis",
+      "Version": "3.2.2"
+    },
+    {
+      "Package": "utf8",
+      "Version": "1.2.6"
+    },
+    {
+      "Package": "vctrs",
+      "Version": "0.7.3"
+    },
+    {
+      "Package": "waldo",
+      "Version": "0.6.2"
+    },
+    {
+      "Package": "whisker",
+      "Version": "0.4.1"
+    },
+    {
+      "Package": "withr",
+      "Version": "3.0.3"
+    },
+    {
+      "Package": "xfun",
+      "Version": "0.62"
+    },
+    {
+      "Package": "XML",
+      "Version": "3.99-0.25"
+    },
+    {
+      "Package": "xml2",
+      "Version": "1.6.0"
+    },
+    {
+      "Package": "xopen",
+      "Version": "1.0.1"
+    },
+    {
+      "Package": "xtable",
+      "Version": "1.8-8"
+    },
+    {
+      "Package": "XVector",
+      "Version": "0.50.0"
+    },
+    {
+      "Package": "yaml",
+      "Version": "2.3.12"
+    },
+    {
+      "Package": "zip",
+      "Version": "3.0.2"
+    },
+    {
+      "Package": "base",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "boot",
+      "Version": "1.3-32"
+    },
+    {
+      "Package": "class",
+      "Version": "7.3-23"
+    },
+    {
+      "Package": "cluster",
+      "Version": "2.1.8.2"
+    },
+    {
+      "Package": "codetools",
+      "Version": "0.2-20"
+    },
+    {
+      "Package": "compiler",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "datasets",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "foreign",
+      "Version": "0.8-91"
+    },
+    {
+      "Package": "graphics",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "grDevices",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "grid",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "KernSmooth",
+      "Version": "2.23-26"
+    },
+    {
+      "Package": "lattice",
+      "Version": "0.22-9"
+    },
+    {
+      "Package": "MASS",
+      "Version": "7.3-65"
+    },
+    {
+      "Package": "Matrix",
+      "Version": "1.7-4"
+    },
+    {
+      "Package": "methods",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "mgcv",
+      "Version": "1.9-4"
+    },
+    {
+      "Package": "nlme",
+      "Version": "3.1-168"
+    },
+    {
+      "Package": "nnet",
+      "Version": "7.3-20"
+    },
+    {
+      "Package": "parallel",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "rpart",
+      "Version": "4.1.24"
+    },
+    {
+      "Package": "spatial",
+      "Version": "7.3-18"
+    },
+    {
+      "Package": "splines",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "stats",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "stats4",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "survival",
+      "Version": "3.8-6"
+    },
+    {
+      "Package": "tcltk",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "tools",
+      "Version": "4.5.3"
+    },
+    {
+      "Package": "utils",
+      "Version": "4.5.3"
+    }
+  ]
+}

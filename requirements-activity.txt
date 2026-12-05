@@ -1,0 +1,8 @@
+# KinaRank: Activity mode
+# Tested with Python 3.12
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+networkx==3.7
+pyarrow==18.0.0
+openpyxl==3.1.5
