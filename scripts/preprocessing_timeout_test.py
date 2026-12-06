@@ -13,9 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 import pandas as pd
-import phospho_preprocessing as pp
+import engine.phospho_preprocessing as pp
 
-from analysis import InputError
+from engine.analysis import InputError
 
 RESULTS = []
 

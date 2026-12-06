@@ -4,7 +4,7 @@ import json
 import os
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def embed(expr, label):
@@ -30,7 +30,7 @@ def generate_preprocessing_qc(folder):
     import pandas as pd
     import sklearn
     from threadpoolctl import threadpool_limits
-    from paper_style import apply_paper_style, paper_palette, set_paper_style
+    from engine.paper_style import apply_paper_style, paper_palette, set_paper_style
 
     folder = Path(folder)
     batch = pd.read_csv(folder / "sample_batch.csv", dtype=str)

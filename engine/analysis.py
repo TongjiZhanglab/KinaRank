@@ -10,7 +10,7 @@ import pandas as pd
 from engine import patient_network_rerank as original
 from engine import kinase_network_metrics as metrics
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 REFERENCE_COLUMNS = ["source", "target", "consensus_direction", "consensus_stimulation", "consensus_inhibition"]
 STATUS = {
     "high": "High-activity candidates",

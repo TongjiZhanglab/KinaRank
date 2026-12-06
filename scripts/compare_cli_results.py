@@ -53,7 +53,7 @@ def main():
     p.add_argument('--expected', type=Path, required=True)
     args = p.parse_args()
     import pandas as pd
-    from analysis import pairwise_influence, ranking_rows, network_metrics_rows, path_level_rows, target_prioritization_rows, ReferenceData, metadata_csv
+    from engine.analysis import pairwise_influence, ranking_rows, network_metrics_rows, path_level_rows, target_prioritization_rows, ReferenceData, metadata_csv
     import csv
     a = json.loads((args.actual / 'result.json').read_text())
     b = json.loads((args.expected / 'result.json').read_text())

@@ -13,7 +13,7 @@ FORMATS = {
     'xlsx': 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
 }
 
-PRIORITIZATION_TEMPLATE = Path(__file__).resolve().parent / '1.data/export_templates/kinase_prioritization_template.xlsx'
+PRIORITIZATION_TEMPLATE = Path(__file__).resolve().parents[1] / '1.data/export_templates/kinase_prioritization_template.xlsx'
 
 
 def serialize_kinase_activity(activity, source=None):

@@ -9,10 +9,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from analysis import InputError
+from engine.analysis import InputError
 from engine import integrate_kinase_activity as integration
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 PARAMETERS = {"library": "KL90", "context_filter": "string700", "minsize": 5,
               "deviation": "leave-one-out site median", "row_zscore_ddof": 1,
               "priority": "activity-site over KLAIC", "site_format": "UniProtID_RsdPosition"}

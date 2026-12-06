@@ -71,7 +71,7 @@ def main():
         with tempfile.TemporaryDirectory(prefix='kinarank-cli-') as work:
             work = Path(work)
             os.environ.setdefault('MPLCONFIGDIR', str(work / 'matplotlib'))
-            from analysis import (ReferenceData, read_activity, run_analysis, ranking_rows,
+            from engine.analysis import (ReferenceData, read_activity, run_analysis, ranking_rows,
                                   metadata_csv, network_metrics_rows, path_level_rows,
                                   target_prioritization_rows, pairwise_influence)
             from engine.patient_network_rerank import ACTIVITY_THRESHOLD, TOP_N
@@ -93,9 +93,9 @@ def main():
                 meta.update(input_shape=list(activity.shape), skipped_accessions=skipped)
             else:
                 import pandas as pd
-                from activity_integration import read_phosphorylation, infer_integrated_activity
-                from phospho_preprocessing import preprocess_phosphorylation
-                from preprocessing_qc import generate_preprocessing_qc
+                from engine.activity_integration import read_phosphorylation, infer_integrated_activity
+                from engine.phospho_preprocessing import preprocess_phosphorylation
+                from engine.preprocessing_qc import generate_preprocessing_qc
                 if 'KINSIGHT_RSCRIPT' not in os.environ and not (ROOT / '.r-env/bin/Rscript').is_file():
                     runner = shutil.which('Rscript')
                     if runner:
@@ -142,7 +142,7 @@ def main():
             write_table(out / 'target_prioritization.csv', combined_rows(result, target_export))
             write_json(out / 'pairwise_influence.json', {sample: pairwise_influence(report) for sample, report in result['reports'].items()})
             if args.xlsx:
-                from result_downloads import serialize_result_table, serialize_kinase_activity
+                from engine.result_downloads import serialize_result_table, serialize_kinase_activity
                 (out / 'kinase_ranking.xlsx').write_bytes(serialize_result_table(rankings, 'xlsx', 'Kinase prioritization').getvalue())
                 if source is not None:
                     (out / 'kinase_activity.xlsx').write_bytes(serialize_kinase_activity(activity, source).getvalue())

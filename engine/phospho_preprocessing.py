@@ -11,9 +11,9 @@ import time
 import numpy as np
 import pandas as pd
 
-from analysis import InputError
+from engine.analysis import InputError
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 BACKGROUND_ROOT = ROOT / "1.data/bg_cohort_phos_linkedomicskb"
 CANCER_TYPES = {name: name for name in ["BRCA", "COAD", "LUAD", "LSCC", "OV",
                                       "CCRCC", "GBM", "HNSCC", "PDAC", "UCEC"]}

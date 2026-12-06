@@ -74,14 +74,14 @@ def main():
             env = os.environ.copy()
             env.update(MPLBACKEND='Agg', MPLCONFIGDIR=str(Path(tmp)/'matplotlib'))
             env['PYTHONDONTWRITEBYTECODE'] = '1'
-            code = ('from analysis import ReferenceData; '
-                    'from result_downloads import serialize_result_table; '
+            code = ('from engine.analysis import ReferenceData; '
+                    'from engine.result_downloads import serialize_result_table; '
                     'refs=ReferenceData(); '
                     'assert len(refs.accessions)>0; '
                     'assert serialize_result_table([["check"],[1]], "xlsx", "Check").getvalue(); '
                     'print("PASS: ranking reference loading and XLSX export")')
             if args.mode != 'activity':
-                code += ('; import activity_integration, phospho_preprocessing, preprocessing_qc; '
+                code += ('; import engine.activity_integration, engine.phospho_preprocessing, engine.preprocessing_qc; '
                          'import kinase_library; '
                          'assert len(kinase_library.get_kinase_list("ser_thr"))>0; '
                          'print("PASS: phosphorylation modules and Kinase Library")')
