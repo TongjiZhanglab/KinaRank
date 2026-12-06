@@ -14,7 +14,7 @@ The proposed MIT license covers only original KinaRank software for which the pr
 | Kinase Library Python package | 1.8.0 | Install as an external dependency; review the license shipped with this exact package and terms for its bundled scoring matrices. Do not infer the package license from the web application. |
 | DreamAI | 0.1.0, locally adapted R source | Local package DESCRIPTION declares GPL (>= 2); some included files have separate GPL notices. Confirm exact upstream commit, local patch, applicable per-file terms, and obligations before distributing source. Preserve notices and corresponding source where required. |
 | R / Bioconductor packages | R 4.5.3; Bioconductor 3.22; sva 3.58.0; impute 1.84.0 | Obtain from upstream repositories under their own licenses. See the R environment manifests for tested versions and dependencies. |
-| Python dependencies | See `requirements-activity-linux.lock.txt` and `requirements-linux.lock.txt` | Installed separately under their respective licenses. Do not relicense or bundle site-packages. |
+| Python dependencies | See `environment/requirements-activity-linux.lock.txt` and `environment/requirements-linux.lock.txt` | Installed separately under their respective licenses. Do not relicense or bundle site-packages. |
 
 Upstream repositories: [KLAIC](https://github.com/ZhangMenghuan-Tongji/KLAIC), [Kinase Library](https://kinase-library.mit.edu/), [DreamAI](https://github.com/WangLab-MSSM/DreamAI), [Bioconductor](https://bioconductor.org/), [CRAN](https://cran.r-project.org/).
 

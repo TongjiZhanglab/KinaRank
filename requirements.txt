@@ -1,6 +1,6 @@
 # KinaRank: Full analysis mode
 # Includes Activity and Phosphorylation modes
--r requirements-activity.txt
+-r environment/requirements-activity.txt
 
 kinase-library==1.8.0
 gseapy==1.1.8

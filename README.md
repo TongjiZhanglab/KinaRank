@@ -66,7 +66,7 @@ Create an isolated Python environment, install the pinned dependencies, and inst
 ```bash
 python3.12 -m venv .venv-activity
 source .venv-activity/bin/activate
-python -m pip install -r requirements-activity-linux.lock.txt
+python -m pip install -r environment/requirements-activity-linux.lock.txt
 python -m pip check
 
 # Optional: if OmniPath is absent from the authorized snapshot:
@@ -91,7 +91,7 @@ Use a separate Python environment for the full workflow:
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements-linux.lock.txt
+python -m pip install -r environment/requirements-linux.lock.txt
 python -m pip check
 ```
 
@@ -175,7 +175,7 @@ Phosphorylation mode additionally exports `kinase_activity.csv`, `kinase_activit
 
 ## 5. Reproducibility and limitations
 
-- `requirements-activity-linux.lock.txt` and `requirements-linux.lock.txt` record tested Python package versions.
+- `environment/requirements-activity-linux.lock.txt` and `environment/requirements-linux.lock.txt` record tested Python package versions.
 - `r-package-versions.tsv`, `r-install-order.tsv`, `r-source-release-manifest.tsv` and `dreamai-source-manifest.json` under `environment/` record the validated R environment and sources.
 - `environment/reference-data-release-manifest.json` records the exact reference files used by the CLI release candidate. `environment/reference-data-manifest.json` records the audited original web-server snapshot; it is not the CLI installation manifest.
 - `scripts/check_install.py` checks the requested environment and reference data before scientific analysis. A successful check is not a validation of every possible input.

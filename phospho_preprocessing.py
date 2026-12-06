@@ -46,7 +46,7 @@ def preprocess_phosphorylation(upload, cancer_type, output_dir, background_root=
                 "started_at": started, "files": {
                     p.name: {"path": str(p), "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
                     for p in [SCRIPT, upload_path, *files]}}
-    lock = ROOT / "r-preprocessing.lock.json"
+    lock = ROOT / "environment/r-preprocessing.lock.json"
     if lock.is_file():
         metadata["environment_lock_sha256"] = hashlib.sha256(lock.read_bytes()).hexdigest()
     manifest = folder / "preprocessing.json"

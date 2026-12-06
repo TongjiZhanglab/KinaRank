@@ -20,7 +20,7 @@ def run(args, **kwargs):
 def check_python(mode):
     if sys.version_info[:2] != (3, 12):
         raise ValueError('The validated Python environment uses Python 3.12 (tested with 3.12.3).')
-    filename = 'requirements-activity-linux.lock.txt' if mode == 'activity' else 'requirements-linux.lock.txt'
+    filename = 'environment/requirements-activity-linux.lock.txt' if mode == 'activity' else 'environment/requirements-linux.lock.txt'
     expected = {}
     for line in (ROOT / filename).read_text().splitlines():
         line = line.strip()
