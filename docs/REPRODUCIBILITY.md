@@ -2,9 +2,9 @@
 
 [Back to KinaRank](../README.md)
 
-> The validation results below refer to the CLI snapshot before the repository directory reorganization.
+> This document records validation before and after the repository directory reorganization.
 
-## 5. Reproducibility and limitations
+## Pre-reorganization validation and limitations
 
 - `environment/requirements-activity-linux.lock.txt` and `environment/requirements-linux.lock.txt` record tested Python package versions.
 - `r-package-versions.tsv`, `r-install-order.tsv`, `r-source-release-manifest.tsv` and `dreamai-source-manifest.json` under `environment/` record the validated R environment and sources.
@@ -15,3 +15,44 @@
 - Fixed versions and checksums improve reproducibility but do not guarantee bitwise identity across operating systems or numerical libraries. Candidate prioritization depends on the input activity, available evidence and network coverage.
 
 Run `python kinarank.py --help` for command-line options. See the [data source documentation](DATA_SOURCES.md) for the frozen resource provenance and transformation details.
+
+## Post-reorganization regression validation
+
+The reorganized CLI implementation was evaluated on
+December 6, 2026, using Linux, Python 3.12.3, R 4.5.3,
+and the previously validated frozen reference snapshot.
+
+| Validation item | Result |
+| --- | --- |
+| Python pinned dependencies | 87/87 passed |
+| R package versions and library paths | 77/77 passed |
+| Reference and example files | 20/20 passed |
+| Internal Python module imports | 10/10 passed |
+| DreamAI KNN and ComBat functional tests | Passed |
+| Activity example | 17 samples, 170 candidate records |
+| Phosphorylation example | 105 samples, 707 candidate records |
+| Activity scientific and export checks | 9/9 passed |
+| Phosphorylation scientific and export checks | 11/11 passed |
+| Input and core resource/engine SHA-256 checks | Passed in both modes |
+| Preprocessing timeout and recovery tests | 9/9 passed |
+
+Both example workflows completed successfully, including
+Excel export and phosphorylation preprocessing QC outputs.
+
+The phosphorylation workflow produced an integrated kinase
+activity matrix containing 183 kinases across 105 input
+samples. Both the inferred activity matrix and the activity
+source annotation matrix passed comparison against the
+previously validated CLI baseline.
+
+Scientific numerical comparisons used a relative tolerance
+of 1e-10 and an absolute tolerance of 1e-12. Structured
+scientific results were compared against the previous CLI
+baseline, while exported tables were checked for consistency
+with the corresponding scientific result object.
+
+These tests support scientific-output equivalence for the
+tested workflows following repository reorganization.
+They do not establish bitwise identity of all output files,
+validation of every possible input, or a complete public
+acquisition route for third-party reference datasets.

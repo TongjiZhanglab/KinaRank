@@ -111,11 +111,11 @@ def main():
     print('PASS: sample_summary.csv')
     if args.mode == 'phosphorylation':
         actual = pd.read_csv(args.actual / 'kinase_activity.csv', index_col=0, float_precision='round_trip')
-        expected = pd.read_csv(args.expected / 'activity.csv', index_col=0, float_precision='round_trip')
+        expected = pd.read_csv((args.expected / 'kinase_activity.csv' if (args.expected / 'kinase_activity.csv').is_file() else args.expected / 'activity.csv'), index_col=0, float_precision='round_trip')
         pd.testing.assert_frame_equal(actual, expected, check_names=False, check_exact=False, rtol=1e-10, atol=1e-12)
         print(f'PASS: inferred activity matrix {actual.shape}')
         actual_source = pd.read_csv(args.actual / 'kinase_activity_source.csv', index_col=0, keep_default_na=False)
-        expected_source = pd.read_csv(args.expected / 'integration/activity_source.csv', index_col=0, keep_default_na=False)
+        expected_source = pd.read_csv((args.expected / 'kinase_activity_source.csv' if (args.expected / 'kinase_activity_source.csv').is_file() else args.expected / 'integration/activity_source.csv'), index_col=0, keep_default_na=False)
         pd.testing.assert_frame_equal(actual_source, expected_source, check_names=False)
         print('PASS: activity source matrix')
     print('ALL CHECKS PASSED')

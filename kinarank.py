@@ -81,7 +81,7 @@ def main():
                      'drug_targets': ROOT / '1.data/drug_targets/fda_pki_kinase_target_merged.csv',
                      'calculation_engine': ROOT / 'engine/kinase_network_metrics.py',
                      'ranking_engine': ROOT / 'engine/patient_network_rerank.py',
-                     'analysis': ROOT / 'analysis.py'}
+                     'analysis': ROOT / 'engine/analysis.py'}
             meta['files'] = {name: {'path': str(path), 'sha256': sha256(path)} for name, path in files.items()}
             threshold = 0.0 if args.mode == 'activity' else ACTIVITY_THRESHOLD
             meta['parameters'] = {'lmax': 3, 'sign_mode': 'all', 'normalization': 'maxabs',
