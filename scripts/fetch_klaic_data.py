@@ -39,7 +39,7 @@ def retrieve(name, size, repo):
 
 def run(args):
     if not args.confirm_authorized:
-        raise ValueError('Review THIRD_PARTY_NOTICES.md and obtain applicable data permissions first; then use --confirm-authorized.')
+        raise ValueError('Review docs/THIRD_PARTY_NOTICES.md and obtain applicable data permissions first; then use --confirm-authorized.')
     if args.git_repo is not None:
         if not args.git_repo.is_dir():
             raise ValueError('Git repository directory does not exist')

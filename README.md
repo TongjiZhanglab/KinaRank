@@ -2,13 +2,13 @@
 
 **Network-informed kinase target prioritization**
 
-[Web server](https://compbiozhanglab.com/kinarank/) · [Online tutorial](https://compbiozhanglab.com/kinarank/tutorial) · [Data sources](DATA_SOURCES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Web server](https://compbiozhanglab.com/kinarank/) · [Online tutorial](https://compbiozhanglab.com/kinarank/tutorial) · [Data sources](docs/DATA_SOURCES.md) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md)
 
 ## Availability
 
 KinaRank is freely accessible without registration through the [web server](https://compbiozhanglab.com/kinarank/), where users can run both analysis modes, explore example results, and consult the [online tutorial](https://compbiozhanglab.com/kinarank/tutorial).
 
-This repository provides the source code for the command-line implementation of the scientific workflow. Third-party reference datasets are not bundled, and a complete public acquisition route for the frozen reference snapshot is not yet available. Local execution requires the appropriate reference files obtained under their applicable terms. Users without these files can use the hosted web server. See [Data sources](DATA_SOURCES.md) and [Third-party notices](THIRD_PARTY_NOTICES.md).
+This repository provides the source code for the command-line implementation of the scientific workflow. Third-party reference datasets are not bundled, and a complete public acquisition route for the frozen reference snapshot is not yet available. Local execution requires the appropriate reference files obtained under their applicable terms. Users without these files can use the hosted web server. See [Data sources](docs/DATA_SOURCES.md) and [Third-party notices](docs/THIRD_PARTY_NOTICES.md).
 
 ## Overview
 
@@ -34,7 +34,7 @@ KinaRank is available without registration at **https://compbiozhanglab.com/kina
 | Activity | `example_activity_df.csv`: 143 kinases × 17 sarcoma cell lines | Lee et al. (2024), Dataset EV6, worksheet `Activity landscapes` ([DOI](https://doi.org/10.1038/s44320-023-00004-7)). |
 | Phosphorylation | `example_phos_df.csv`: 41,372 phosphosite rows × 105 BRCA samples | CPTAC BRCA phosphoproteomics obtained through LinkedOmicsKB ([download page](https://kb.linkedomics.org/download)). |
 
-The activity example uses the original published scores for a subset of kinases, with gene names mapped to UniProt accessions. KinaRank uses these scores directly without recalculating or additionally normalizing them. In phosphorylation mode, KinaRank instead infers activity from the uploaded phosphosite matrix after reference-assisted preprocessing. See [DATA_SOURCES.md](DATA_SOURCES.md) for provenance and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for applicable terms. The exact acquisition and redistribution terms for the BRCA example remain under review.
+The activity example uses the original published scores for a subset of kinases, with gene names mapped to UniProt accessions. KinaRank uses these scores directly without recalculating or additionally normalizing them. In phosphorylation mode, KinaRank instead infers activity from the uploaded phosphosite matrix after reference-assisted preprocessing. See [DATA_SOURCES.md](docs/DATA_SOURCES.md) for provenance and [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for applicable terms. The exact acquisition and redistribution terms for the BRCA example remain under review.
 
 ## 2. Local installation
 
@@ -51,7 +51,7 @@ The examples below assume you have obtained the source repository and are runnin
 
 **Reference files are not bundled in this repository.** Redistribution permissions and a public acquisition route for the exact integrated snapshots are not yet fully established. A complete local installation requires independently obtaining the corresponding licensed reference files with the relative paths and SHA-256 hashes in `environment/reference-data-release-manifest.json`. The local reference installer does not fetch restricted databases. As a verified exception, the separate OmniPath acquisition script below can reconstruct the exact canonical network content from the academic API, provided the upstream content has not changed. The four KLAIC references have a verified pinned upstream Git commit; see Option B for conditional acquisition after confirming applicable data permissions. Other reference files still require the authorized frozen snapshot. The CLI human kinome workbook retains only the original 528 ordered UniProt accessions and Gene Names; the web server retains its full annotation table. The CLI installer requires the exact validated two-column workbook, not a regenerated XLSX or the original full workbook.
 
-See [DATA_SOURCES.md](DATA_SOURCES.md) for provenance, file layout and upstream sources, and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for licensing restrictions. Until an authorized acquisition route is available, use the web server if you do not have the exact local reference files.
+See [DATA_SOURCES.md](docs/DATA_SOURCES.md) for provenance, file layout and upstream sources, and [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for licensing restrictions. Until an authorized acquisition route is available, use the web server if you do not have the exact local reference files.
 
 Set `REFERENCE_DIR` to an existing, lawfully obtained reference directory outside the repository. It must contain the remaining required `1.data/` and, for phosphorylation mode, `engine/klaic/data/` trees. OmniPath can instead be obtained separately using `python scripts/fetch_omnipath.py` after Python dependencies are installed. Review the source-specific academic-use terms before retrieval. The script stops if canonical content has changed and never overwrites an existing network. An existing original byte-verified network can simply be retained; the reference installer accepts either the original or the validated canonical reconstruction. Do not use untrusted pickle files.
 
@@ -123,7 +123,7 @@ The four KLAIC data files were verified byte-for-byte against commit `d3dc977a2b
 python scripts/fetch_klaic_data.py --target "$REFERENCE_DIR" --confirm-authorized
 ```
 
-An existing authorized KLAIC Git clone can be used with `--git-repo /path/to/KLAIC`. The script reads the four pinned files, checks exact SHA-256 and file sizes against the release manifest, and refuses changed files or conflicting destinations. It does not deserialize pickle files. Availability in GitHub does not itself grant a right to use or redistribute third-party data; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). This optional acquisition route does not provide the other missing references.
+An existing authorized KLAIC Git clone can be used with `--git-repo /path/to/KLAIC`. The script reads the four pinned files, checks exact SHA-256 and file sizes against the release manifest, and refuses changed files or conflicting destinations. It does not deserialize pickle files. Availability in GitHub does not itself grant a right to use or redistribute third-party data; see [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md). This optional acquisition route does not provide the other missing references.
 
 Install the BRCA references and run the installation checker:
 
@@ -183,11 +183,11 @@ Phosphorylation mode additionally exports `kinase_activity.csv`, `kinase_activit
 - The R dependency installer was tested using an empty library and a verified offline source cache: all 76 archives and the reconstructed DreamAI source passed integrity checks; all 77 R packages passed version and library-path checks, and the DreamAI KNN and ComBat functional tests passed. This does not establish a complete public online installation route or validation on other platforms.
 - Fixed versions and checksums improve reproducibility but do not guarantee bitwise identity across operating systems or numerical libraries. Candidate prioritization depends on the input activity, available evidence and network coverage.
 
-Run `python kinarank.py --help` for command-line options. See the [data source documentation](DATA_SOURCES.md) for the frozen resource provenance and transformation details.
+Run `python kinarank.py --help` for command-line options. See the [data source documentation](docs/DATA_SOURCES.md) for the frozen resource provenance and transformation details.
 
 ## 6. License and citation
 
-The MIT license in this repository applies to original KinaRank software for which the copyright holders have licensing authority. Third-party software, including KLAIC and DreamAI patches, retains its own terms and attribution. Reference and example data are excluded from the MIT grant. See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [patches/README.md](patches/README.md).
+The MIT license in this repository applies to original KinaRank software for which the copyright holders have licensing authority. Third-party software, including KLAIC and DreamAI patches, retains its own terms and attribution. Reference and example data are excluded from the MIT grant. See [LICENSE](LICENSE), [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) and [patches/README.md](patches/README.md).
 
 A software citation record is provided in [CITATION.cff](CITATION.cff). The listed software authors are Menghuan Zhang, Yizhi Zhang and Yong Zhang. A formal software release version and manuscript DOI are not yet specified. Cite the applicable upstream methods and databases as well.
 

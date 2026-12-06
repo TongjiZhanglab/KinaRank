@@ -6,7 +6,7 @@ The patch contains the retained changes to `R/Brinn.R`, `R/DreamAI_bagging.R`, `
 
 The installer excludes platform-specific compiled binaries, project/history files and `.Rbuildignore`, and verifies source files against `environment/dreamai-source-manifest.json`. It downloads upstream sources rather than distributing a precompiled R package.
 
-**License boundary:** this patch contains changes to third-party DreamAI code and is excluded from the root KinaRank MIT license. The upstream package DESCRIPTION declares GPL (>= 2), and some bundled source files carry separate GPL notices. Preserve upstream copyright and applicable license notices. The patch's redistribution terms and the authority to distribute the retained modifications must be confirmed before public release. This notice is not a substitute for any required license text or corresponding-source obligations. See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
+**License boundary:** this patch contains changes to third-party DreamAI code and is excluded from the root KinaRank MIT license. The upstream package DESCRIPTION declares GPL (>= 2), and some bundled source files carry separate GPL notices. Preserve upstream copyright and applicable license notices. The patch's redistribution terms and the authority to distribute the retained modifications must be confirmed before public release. This notice is not a substitute for any required license text or corresponding-source obligations. See [THIRD_PARTY_NOTICES.md](../docs/THIRD_PARTY_NOTICES.md).
 
 ## Upstream license notices
 

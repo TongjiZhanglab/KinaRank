@@ -70,7 +70,7 @@ A public code-only release may be possible before all data permissions are resol
 ## DreamAI original license documents
 
 The original DreamAI license documents and package
-metadata are preserved in [patches/licenses/](patches/licenses/).
+metadata are preserved in [patches/licenses/](../patches/licenses/).
 
-See [patches/README.md](patches/README.md) for the
+See [patches/README.md](../patches/README.md) for the
 upstream version, modified files and license boundaries.
